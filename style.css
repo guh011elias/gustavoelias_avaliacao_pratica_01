@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/*Cores*/
+.background {
+    background-color: #15384B;
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.back-primario {
+    background-color: #15384B;
+}
+
+.back-secundario {
+    background-color: #6CE7E3;
+}
+
+/*Container*/
+.content {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;  /*centraliza conteudo*/
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.content-bemvindo-login {
+    width: 85%;
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+}
+/*Logo*/
+.logogrande {
+    width: 65%;
+    max-width: 250px;
+    display: block;
+    margin: 0 auto;
+}
+
+.logomedia {
+    width: 50%;
+    max-width: 180px;
+    display: block;
+    margin: 0 auto;
+}
+
+.logopequena {
+    width: 90px;
+    display: block;
+    margin-left: 5vh;
+}
+
+/*Textos*/
+.title-1 {
+    color: #f5fbf9;
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.title-2 {
+    color: #15384B;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+}
+
+.text-info {
+    color: #f5fbf9;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    text-align: center;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.text-info2 {
+    color: #15384B;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.text-info3 {
+    color: #f5fbf9;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.text-info4 {
+    color: #f5fbf9;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/*alinhar texto*/
+.text-left {
+    text-align: left;
+}
+
+/*Botão*/
+.btn-primary {
+    background-color: #f5fbf9;
+    color: #15384B;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    height: 52px;
+    width: 60%;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    display: block;
+    margin: 0 auto;
+}
+
+/*Input*/
+.input-primary {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    height: 46px;
+    width: 100%;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 20px;
+    color: #15384B;
+    background-color: #f5fbf9;
+    box-sizing: border-box;
+}
+
+/*Margens*/
+.top1{
+    margin-top: 1vh;
+}
+.top2{
+    margin-top: 2vh;
+}
+.top3{
+    margin-top: 3vh;
+}
+.top4{
+    margin-top: 4vh;
+}
+.top5{
+    margin-top: 5vh;
+}
+.top6{
+    margin-top: 6vh;
+}
+.top7{
+    margin-top: 7vh;
+}
+.top8{
+    margin-top: 8vh;
+}
+.top10{
+    margin-top: 10vh;
+}
+
+/*ELEMENTOS*/
+.fileiracards {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.card {
+    background-color: #c2e6fa;
+    color: #15384B;
+    border-radius: 16px;
+    padding: 16px 14px;
+    flex: 1;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.card strong {
+    font-size: 13px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.cardgrande {
+    background-color: #c2e6fa;
+    color: #15384B;
+    border-radius: 16px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.textocardgrande h2 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.textocardgrande p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.3;
+}
+
+.iconetesoura {
+    width: 130px;
+    height: auto;
+    margin-left: 5px;
+}
+
+.headercatalogo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-left: 5vh;
+}
+
+.headertitulo {
+    color: #f5fbf9;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    margin-right: 2vh;
+    border-bottom: 2px solid #a8dce7;
+}
+
+.gradeservicos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+}
+
+.servico {
+    background-color: #c2e6fa;
+    color: #15384B;
+    border-radius: 16px;
+    padding: 16px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 13px;
+    text-align: center;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.servico img {
+    height: 40px;
+    width: auto;
+}
+
+.cartaoestrelas {
+    background-color: #c2e6fa;
+    color: #15384B;
+    border-radius: 16px;
+    padding: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.cartaoestrelas h3 {
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.cartaoestrelas p {
+    margin: 0;
+    font-size: 11px;
+}
+
+.fileiraestrelas {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.estrelas {
+    width: 18px;
+    height: 18px;
+}
